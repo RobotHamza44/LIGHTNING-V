@@ -1,0 +1,823 @@
+==== Slow 1100mV 85C Model ====
++-------------------------------------------------+
+; Fmax Summary                                    ;
++-----------+-----------------+------------+------+
+; Fmax      ; Restricted Fmax ; Clock Name ; Note ;
++-----------+-----------------+------------+------+
+; 38.96 MHz ; 38.96 MHz       ; clk        ;      ;
++-----------+-----------------+------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Report Timing                                                                                                                                                                                                                                                                                                     ;
++-------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                                                                                                           ; To Node                                                                                                       ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 7.166 ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a8~portb_address_reg6 ; clk          ; clk         ; 20.000       ; -1.269     ; 11.245     ;
++-------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
++---------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Report Timing                                                                                                                                           ;
++-------+-------------------------------------+-------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                           ; To Node                             ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-------------------------------------+-------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.367 ; riscv_soc:soc|riscv_core:core|pc[1] ; riscv_soc:soc|riscv_core:core|pc[1] ; clk          ; clk         ; 0.000        ; 0.089      ; 0.456      ;
++-------+-------------------------------------+-------------------------------------+--------------+-------------+--------------+------------+------------+
+==== Slow 1100mV 0C Model ====
++-------------------------------------------------+
+; Fmax Summary                                    ;
++-----------+-----------------+------------+------+
+; Fmax      ; Restricted Fmax ; Clock Name ; Note ;
++-----------+-----------------+------------+------+
+; 39.16 MHz ; 39.16 MHz       ; clk        ;      ;
++-----------+-----------------+------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Report Timing                                                                                                                                                                                                                                                                                                     ;
++-------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                                                                                                           ; To Node                                                                                                       ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 7.233 ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a8~portb_address_reg6 ; clk          ; clk         ; 20.000       ; -1.324     ; 11.123     ;
++-------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
++---------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Report Timing                                                                                                                                           ;
++-------+-------------------------------------+-------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                           ; To Node                             ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-------------------------------------+-------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.391 ; riscv_soc:soc|riscv_core:core|pc[1] ; riscv_soc:soc|riscv_core:core|pc[1] ; clk          ; clk         ; 0.000        ; 0.084      ; 0.475      ;
++-------+-------------------------------------+-------------------------------------+--------------+-------------+--------------+------------+------------+
+==== Fast 1100mV 85C Model ====
++-------------------------------------------------+
+; Fmax Summary                                    ;
++-----------+-----------------+------------+------+
+; Fmax      ; Restricted Fmax ; Clock Name ; Note ;
++-----------+-----------------+------------+------+
+; 62.16 MHz ; 62.16 MHz       ; clk        ;      ;
++-----------+-----------------+------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Report Timing                                                                                                                                                                                                                                                                                                      ;
++--------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                                                                                                           ; To Node                                                                                                       ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 11.956 ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a5~portb_address_reg9 ; clk          ; clk         ; 20.000       ; -0.588     ; 7.136      ;
++--------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
++---------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Report Timing                                                                                                                                           ;
++-------+-------------------------------------+-------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                           ; To Node                             ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-------------------------------------+-------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.179 ; riscv_soc:soc|riscv_core:core|pc[1] ; riscv_soc:soc|riscv_core:core|pc[1] ; clk          ; clk         ; 0.000        ; 0.038      ; 0.217      ;
++-------+-------------------------------------+-------------------------------------+--------------+-------------+--------------+------------+------------+
+==== Fast 1100mV 0C Model ====
++-------------------------------------------------+
+; Fmax Summary                                    ;
++-----------+-----------------+------------+------+
+; Fmax      ; Restricted Fmax ; Clock Name ; Note ;
++-----------+-----------------+------------+------+
+; 68.27 MHz ; 68.27 MHz       ; clk        ;      ;
++-----------+-----------------+------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Report Timing                                                                                                                                                                                                                                                                                                      ;
++--------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                                                                                                           ; To Node                                                                                                       ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 12.676 ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a5~portb_address_reg9 ; clk          ; clk         ; 20.000       ; -0.615     ; 6.389      ;
++--------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
++---------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Report Timing                                                                                                                                           ;
++-------+-------------------------------------+-------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                           ; To Node                             ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-------------------------------------+-------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.172 ; riscv_soc:soc|riscv_core:core|pc[1] ; riscv_soc:soc|riscv_core:core|pc[1] ; clk          ; clk         ; 0.000        ; 0.033      ; 0.205      ;
++-------+-------------------------------------+-------------------------------------+--------------+-------------+--------------+------------+------------+
+----------------
+; Command Info ;
+----------------
+Report Timing: Found 3 setup paths (0 violated).  Worst case slack is 7.166 
+
+Tcl Command:
+    report_timing -append -setup -file reports/de1_soc-timing.txt -npaths 3 -detail full_path
+
+Options:
+    -setup 
+    -npaths 3 
+    -detail full_path 
+    -file {reports/de1_soc-timing.txt} 
+    -append 
+
+Delay Model:
+    Slow 1100mV 85C Model
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Summary of Paths                                                                                                                                                                                                                                                                                                  ;
++-------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                                                                                                           ; To Node                                                                                                       ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 7.166 ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a8~portb_address_reg6 ; clk          ; clk         ; 20.000       ; -1.269     ; 11.245     ;
+; 7.200 ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a5~portb_address_reg8 ; clk          ; clk         ; 20.000       ; -1.270     ; 11.210     ;
+; 7.203 ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a8~portb_address_reg6 ; clk          ; clk         ; 20.000       ; -1.269     ; 11.208     ;
++-------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+Path #1: Setup slack is 7.166 
+===============================================================================
++------------------------------------------------------------------------------------------------------------------------------------------+
+; Path Summary                                                                                                                             ;
++--------------------+---------------------------------------------------------------------------------------------------------------------+
+; Property           ; Value                                                                                                               ;
++--------------------+---------------------------------------------------------------------------------------------------------------------+
+; From Node          ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ;
+; To Node            ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a8~portb_address_reg6       ;
+; Launch Clock       ; clk                                                                                                                 ;
+; Latch Clock        ; clk (INVERTED)                                                                                                      ;
+; Data Arrival Time  ; 22.380                                                                                                              ;
+; Data Required Time ; 29.546                                                                                                              ;
+; Slack              ; 7.166                                                                                                               ;
++--------------------+---------------------------------------------------------------------------------------------------------------------+
+
++------------------------------------------------------------------------------------+
+; Statistics                                                                         ;
++------------------------+--------+-------+-------------+------------+-------+-------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min   ; Max   ;
++------------------------+--------+-------+-------------+------------+-------+-------+
+; Setup Relationship     ; 20.000 ;       ;             ;            ;       ;       ;
+; Clock Skew             ; -1.269 ;       ;             ;            ;       ;       ;
+; Data Delay             ; 11.245 ;       ;             ;            ;       ;       ;
+; Number of Logic Levels ;        ; 5     ;             ;            ;       ;       ;
+; Physical Delays        ;        ;       ;             ;            ;       ;       ;
+;  Arrival Path          ;        ;       ;             ;            ;       ;       ;
+;   Clock                ;        ;       ;             ;            ;       ;       ;
+;    IC                  ;        ; 4     ; 8.262       ; 74         ; 0.000 ; 4.008 ;
+;    Cell                ;        ; 5     ; 2.873       ; 26         ; 0.000 ; 1.373 ;
+;    uTco                ;        ; 1     ; 0.000       ; 0          ; 0.000 ; 0.000 ;
+;   Data                 ;        ;       ;             ;            ;       ;       ;
+;    IC                  ;        ; 8     ; 7.089       ; 63         ; 0.000 ; 1.939 ;
+;    Cell                ;        ; 9     ; 4.156       ; 37         ; 0.000 ; 0.906 ;
+;    uTco                ;        ; 1     ; 0.000       ; 0          ; 0.000 ; 0.000 ;
+;  Required Path         ;        ;       ;             ;            ;       ;       ;
+;   Clock                ;        ;       ;             ;            ;       ;       ;
+;    IC                  ;        ; 4     ; 5.769       ; 77         ; 0.000 ; 2.334 ;
+;    Cell                ;        ; 5     ; 1.692       ; 23         ; 0.000 ; 0.661 ;
+;    uTco                ;        ; 1     ; 0.000       ; 0          ; 0.000 ; 0.000 ;
++------------------------+--------+-------+-------------+------------+-------+-------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                                                    ;
++----------+---------+----+------+--------+----------------------+---------------------------------------------------------------------------------------------------------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location             ; Element                                                                                                             ;
++----------+---------+----+------+--------+----------------------+---------------------------------------------------------------------------------------------------------------------+
+; 0.000    ; 0.000   ;    ;      ;        ;                      ; launch edge time                                                                                                    ;
+; 11.135   ; 11.135  ;    ;      ;        ;                      ; clock path                                                                                                          ;
+;   0.000  ;   0.000 ;    ;      ;        ;                      ; source latency                                                                                                      ;
+;   0.000  ;   0.000 ;    ;      ; 1      ; PIN_AF14             ; CLOCK_50                                                                                                            ;
+;   0.000  ;   0.000 ; RR ; IC   ; 1      ; IOIBUF_X32_Y0_N1     ; CLOCK_50~input|i                                                                                                    ;
+;   0.661  ;   0.661 ; RR ; CELL ; 1      ; IOIBUF_X32_Y0_N1     ; CLOCK_50~input|o                                                                                                    ;
+;   2.758  ;   2.097 ; RR ; IC   ; 1      ; FF_X31_Y8_N43        ; clk|clk                                                                                                             ;
+;   3.314  ;   0.556 ; RR ; CELL ; 1      ; FF_X31_Y8_N43        ; clk                                                                                                                 ;
+;   3.314  ;   0.000 ;    ; uTco ; 1      ; FF_X31_Y8_N43        ; clk                                                                                                                 ;
+;   3.314  ;   0.000 ; RR ; CELL ; 1      ; FF_X31_Y8_N43        ; clk|q                                                                                                               ;
+;   7.322  ;   4.008 ; RR ; IC   ; 1      ; CLKCTRL_G2           ; clk~CLKENA0|inclk                                                                                                   ;
+;   7.605  ;   0.283 ; RR ; CELL ; 1274   ; CLKCTRL_G2           ; clk~CLKENA0|outclk                                                                                                  ;
+;   9.762  ;   2.157 ; RR ; IC   ; 14     ; M10K_X26_Y58_N0      ; soc|u_imem|mem_rtl_0|auto_generated|ram_block1a20|clk0                                                              ;
+;   11.135 ;   1.373 ; RR ; CELL ; 2      ; M10K_X26_Y58_N0      ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ;
+; 22.380   ; 11.245  ;    ;      ;        ;                      ; data path                                                                                                           ;
+;   11.135 ;   0.000 ;    ; uTco ; 2      ; M10K_X26_Y58_N0      ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ;
+;   12.041 ;   0.906 ; RF ; CELL ; 132    ; M10K_X26_Y58_N0      ; soc|u_imem|mem_rtl_0|auto_generated|ram_block1a20|portadataout[0]                                                   ;
+;   13.980 ;   1.939 ; FF ; IC   ; 1      ; LABCELL_X31_Y63_N0   ; soc|core|u_regfile|registers~2633|datad                                                                             ;
+;   14.416 ;   0.436 ; FF ; CELL ; 1      ; LABCELL_X31_Y63_N0   ; soc|core|u_regfile|registers~2633|combout                                                                           ;
+;   15.172 ;   0.756 ; FF ; IC   ; 1      ; MLABCELL_X28_Y61_N24 ; soc|core|u_regfile|registers~1708|dataa                                                                             ;
+;   15.667 ;   0.495 ; FF ; CELL ; 1      ; MLABCELL_X28_Y61_N24 ; soc|core|u_regfile|registers~1708|combout                                                                           ;
+;   16.420 ;   0.753 ; FF ; IC   ; 1      ; LABCELL_X27_Y63_N39  ; soc|core|u_regfile|registers~1720|dataa                                                                             ;
+;   16.899 ;   0.479 ; FF ; CELL ; 5      ; LABCELL_X27_Y63_N39  ; soc|core|u_regfile|registers~1720|combout                                                                           ;
+;   18.489 ;   1.590 ; FF ; IC   ; 1      ; LABCELL_X40_Y62_N21  ; soc|core|alu_b[6]~14|datab                                                                                          ;
+;   18.968 ;   0.479 ; FF ; CELL ; 3      ; LABCELL_X40_Y62_N21  ; soc|core|alu_b[6]~14|combout                                                                                        ;
+;   19.163 ;   0.195 ; FF ; IC   ; 3      ; LABCELL_X40_Y62_N48  ; soc|core|u_alu|adder_result[6]|datad                                                                                ;
+;   19.826 ;   0.663 ; FR ; CELL ; 1      ; LABCELL_X40_Y62_N48  ; soc|core|u_alu|adder_result[6]|cout                                                                                 ;
+;   19.826 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X40_Y62_N51  ; soc|core|u_alu|adder_result[7]|cin                                                                                  ;
+;   19.826 ;   0.000 ; RR ; CELL ; 1      ; LABCELL_X40_Y62_N51  ; soc|core|u_alu|adder_result[7]|cout                                                                                 ;
+;   19.826 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X40_Y62_N54  ; soc|core|u_alu|adder_result[8]|cin                                                                                  ;
+;   20.132 ;   0.306 ; RF ; CELL ; 54     ; LABCELL_X40_Y62_N54  ; soc|core|u_alu|adder_result[8]|sumout                                                                               ;
+;   21.988 ;   1.856 ; FF ; IC   ; 1      ; M10K_X49_Y59_N0      ; soc|u_dmem|mem_rtl_0|auto_generated|ram_block1a8|portbaddr[6]                                                       ;
+;   22.380 ;   0.392 ; FF ; CELL ; 0      ; M10K_X49_Y59_N0      ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a8~portb_address_reg6       ;
++----------+---------+----+------+--------+----------------------+---------------------------------------------------------------------------------------------------------------------+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                                                         ;
++----------+---------+----+------+--------+------------------+---------------------------------------------------------------------------------------------------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location         ; Element                                                                                                       ;
++----------+---------+----+------+--------+------------------+---------------------------------------------------------------------------------------------------------------+
+; 20.000   ; 20.000  ;    ;      ;        ;                  ; latch edge time                                                                                               ;
+; 29.866   ; 9.866   ;    ;      ;        ;                  ; clock path                                                                                                    ;
+;   20.000 ;   0.000 ;    ;      ;        ;                  ; source latency                                                                                                ;
+;   20.000 ;   0.000 ;    ;      ; 1      ; PIN_AF14         ; CLOCK_50                                                                                                      ;
+;   20.000 ;   0.000 ; RR ; IC   ; 1      ; IOIBUF_X32_Y0_N1 ; CLOCK_50~input|i                                                                                              ;
+;   20.661 ;   0.661 ; RR ; CELL ; 1      ; IOIBUF_X32_Y0_N1 ; CLOCK_50~input|o                                                                                              ;
+;   22.461 ;   1.800 ; RR ; IC   ; 1      ; FF_X31_Y8_N43    ; clk|clk                                                                                                       ;
+;   22.846 ;   0.385 ; RR ; CELL ; 1      ; FF_X31_Y8_N43    ; clk                                                                                                           ;
+;   22.846 ;   0.000 ;    ; uTco ; 1      ; FF_X31_Y8_N43    ; clk                                                                                                           ;
+;   22.846 ;   0.000 ; FF ; CELL ; 1      ; FF_X31_Y8_N43    ; clk|q                                                                                                         ;
+;   25.180 ;   2.334 ; FF ; IC   ; 1      ; CLKCTRL_G2       ; clk~CLKENA0|inclk                                                                                             ;
+;   25.456 ;   0.276 ; FF ; CELL ; 1274   ; CLKCTRL_G2       ; clk~CLKENA0|outclk                                                                                            ;
+;   27.091 ;   1.635 ; FF ; IC   ; 14     ; M10K_X49_Y59_N0  ; soc|u_dmem|mem_rtl_0|auto_generated|ram_block1a8|clk1                                                         ;
+;   27.461 ;   0.370 ; FR ; CELL ; 0      ; M10K_X49_Y59_N0  ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a8~portb_address_reg6 ;
+;   29.866 ;   2.405 ;    ;      ;        ;                  ; clock pessimism removed                                                                                       ;
+; 29.546   ; -0.320  ;    ;      ;        ;                  ; clock uncertainty                                                                                             ;
+; 29.546   ; 0.000   ;    ; uTsu ; 0      ; M10K_X49_Y59_N0  ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a8~portb_address_reg6 ;
++----------+---------+----+------+--------+------------------+---------------------------------------------------------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+Path #2: Setup slack is 7.200 
+===============================================================================
++------------------------------------------------------------------------------------------------------------------------------------------+
+; Path Summary                                                                                                                             ;
++--------------------+---------------------------------------------------------------------------------------------------------------------+
+; Property           ; Value                                                                                                               ;
++--------------------+---------------------------------------------------------------------------------------------------------------------+
+; From Node          ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ;
+; To Node            ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a5~portb_address_reg8       ;
+; Launch Clock       ; clk                                                                                                                 ;
+; Latch Clock        ; clk (INVERTED)                                                                                                      ;
+; Data Arrival Time  ; 22.345                                                                                                              ;
+; Data Required Time ; 29.545                                                                                                              ;
+; Slack              ; 7.200                                                                                                               ;
++--------------------+---------------------------------------------------------------------------------------------------------------------+
+
++------------------------------------------------------------------------------------+
+; Statistics                                                                         ;
++------------------------+--------+-------+-------------+------------+-------+-------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min   ; Max   ;
++------------------------+--------+-------+-------------+------------+-------+-------+
+; Setup Relationship     ; 20.000 ;       ;             ;            ;       ;       ;
+; Clock Skew             ; -1.270 ;       ;             ;            ;       ;       ;
+; Data Delay             ; 11.210 ;       ;             ;            ;       ;       ;
+; Number of Logic Levels ;        ; 5     ;             ;            ;       ;       ;
+; Physical Delays        ;        ;       ;             ;            ;       ;       ;
+;  Arrival Path          ;        ;       ;             ;            ;       ;       ;
+;   Clock                ;        ;       ;             ;            ;       ;       ;
+;    IC                  ;        ; 4     ; 8.262       ; 74         ; 0.000 ; 4.008 ;
+;    Cell                ;        ; 5     ; 2.873       ; 26         ; 0.000 ; 1.373 ;
+;    uTco                ;        ; 1     ; 0.000       ; 0          ; 0.000 ; 0.000 ;
+;   Data                 ;        ;       ;             ;            ;       ;       ;
+;    IC                  ;        ; 10    ; 6.894       ; 61         ; 0.000 ; 1.939 ;
+;    Cell                ;        ; 11    ; 4.316       ; 39         ; 0.000 ; 0.906 ;
+;    uTco                ;        ; 1     ; 0.000       ; 0          ; 0.000 ; 0.000 ;
+;  Required Path         ;        ;       ;             ;            ;       ;       ;
+;   Clock                ;        ;       ;             ;            ;       ;       ;
+;    IC                  ;        ; 4     ; 5.769       ; 77         ; 0.000 ; 2.334 ;
+;    Cell                ;        ; 5     ; 1.691       ; 23         ; 0.000 ; 0.661 ;
+;    uTco                ;        ; 1     ; 0.000       ; 0          ; 0.000 ; 0.000 ;
++------------------------+--------+-------+-------------+------------+-------+-------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                                                    ;
++----------+---------+----+------+--------+----------------------+---------------------------------------------------------------------------------------------------------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location             ; Element                                                                                                             ;
++----------+---------+----+------+--------+----------------------+---------------------------------------------------------------------------------------------------------------------+
+; 0.000    ; 0.000   ;    ;      ;        ;                      ; launch edge time                                                                                                    ;
+; 11.135   ; 11.135  ;    ;      ;        ;                      ; clock path                                                                                                          ;
+;   0.000  ;   0.000 ;    ;      ;        ;                      ; source latency                                                                                                      ;
+;   0.000  ;   0.000 ;    ;      ; 1      ; PIN_AF14             ; CLOCK_50                                                                                                            ;
+;   0.000  ;   0.000 ; RR ; IC   ; 1      ; IOIBUF_X32_Y0_N1     ; CLOCK_50~input|i                                                                                                    ;
+;   0.661  ;   0.661 ; RR ; CELL ; 1      ; IOIBUF_X32_Y0_N1     ; CLOCK_50~input|o                                                                                                    ;
+;   2.758  ;   2.097 ; RR ; IC   ; 1      ; FF_X31_Y8_N43        ; clk|clk                                                                                                             ;
+;   3.314  ;   0.556 ; RR ; CELL ; 1      ; FF_X31_Y8_N43        ; clk                                                                                                                 ;
+;   3.314  ;   0.000 ;    ; uTco ; 1      ; FF_X31_Y8_N43        ; clk                                                                                                                 ;
+;   3.314  ;   0.000 ; RR ; CELL ; 1      ; FF_X31_Y8_N43        ; clk|q                                                                                                               ;
+;   7.322  ;   4.008 ; RR ; IC   ; 1      ; CLKCTRL_G2           ; clk~CLKENA0|inclk                                                                                                   ;
+;   7.605  ;   0.283 ; RR ; CELL ; 1274   ; CLKCTRL_G2           ; clk~CLKENA0|outclk                                                                                                  ;
+;   9.762  ;   2.157 ; RR ; IC   ; 14     ; M10K_X26_Y58_N0      ; soc|u_imem|mem_rtl_0|auto_generated|ram_block1a20|clk0                                                              ;
+;   11.135 ;   1.373 ; RR ; CELL ; 2      ; M10K_X26_Y58_N0      ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ;
+; 22.345   ; 11.210  ;    ;      ;        ;                      ; data path                                                                                                           ;
+;   11.135 ;   0.000 ;    ; uTco ; 2      ; M10K_X26_Y58_N0      ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ;
+;   12.041 ;   0.906 ; RF ; CELL ; 132    ; M10K_X26_Y58_N0      ; soc|u_imem|mem_rtl_0|auto_generated|ram_block1a20|portadataout[0]                                                   ;
+;   13.980 ;   1.939 ; FF ; IC   ; 1      ; LABCELL_X31_Y63_N0   ; soc|core|u_regfile|registers~2633|datad                                                                             ;
+;   14.416 ;   0.436 ; FF ; CELL ; 1      ; LABCELL_X31_Y63_N0   ; soc|core|u_regfile|registers~2633|combout                                                                           ;
+;   15.172 ;   0.756 ; FF ; IC   ; 1      ; MLABCELL_X28_Y61_N24 ; soc|core|u_regfile|registers~1708|dataa                                                                             ;
+;   15.667 ;   0.495 ; FF ; CELL ; 1      ; MLABCELL_X28_Y61_N24 ; soc|core|u_regfile|registers~1708|combout                                                                           ;
+;   16.420 ;   0.753 ; FF ; IC   ; 1      ; LABCELL_X27_Y63_N39  ; soc|core|u_regfile|registers~1720|dataa                                                                             ;
+;   16.899 ;   0.479 ; FF ; CELL ; 5      ; LABCELL_X27_Y63_N39  ; soc|core|u_regfile|registers~1720|combout                                                                           ;
+;   18.489 ;   1.590 ; FF ; IC   ; 1      ; LABCELL_X40_Y62_N21  ; soc|core|alu_b[6]~14|datab                                                                                          ;
+;   18.968 ;   0.479 ; FF ; CELL ; 3      ; LABCELL_X40_Y62_N21  ; soc|core|alu_b[6]~14|combout                                                                                        ;
+;   19.163 ;   0.195 ; FF ; IC   ; 3      ; LABCELL_X40_Y62_N48  ; soc|core|u_alu|adder_result[6]|datad                                                                                ;
+;   19.826 ;   0.663 ; FR ; CELL ; 1      ; LABCELL_X40_Y62_N48  ; soc|core|u_alu|adder_result[6]|cout                                                                                 ;
+;   19.826 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X40_Y62_N51  ; soc|core|u_alu|adder_result[7]|cin                                                                                  ;
+;   19.826 ;   0.000 ; RR ; CELL ; 1      ; LABCELL_X40_Y62_N51  ; soc|core|u_alu|adder_result[7]|cout                                                                                 ;
+;   19.826 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X40_Y62_N54  ; soc|core|u_alu|adder_result[8]|cin                                                                                  ;
+;   19.869 ;   0.043 ; RR ; CELL ; 1      ; LABCELL_X40_Y62_N54  ; soc|core|u_alu|adder_result[8]|cout                                                                                 ;
+;   19.869 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X40_Y62_N57  ; soc|core|u_alu|adder_result[9]|cin                                                                                  ;
+;   19.869 ;   0.000 ; RR ; CELL ; 1      ; LABCELL_X40_Y62_N57  ; soc|core|u_alu|adder_result[9]|cout                                                                                 ;
+;   19.869 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X40_Y61_N0   ; soc|core|u_alu|adder_result[10]|cin                                                                                 ;
+;   20.312 ;   0.443 ; RF ; CELL ; 55     ; LABCELL_X40_Y61_N0   ; soc|core|u_alu|adder_result[10]|sumout                                                                              ;
+;   21.973 ;   1.661 ; FF ; IC   ; 1      ; M10K_X49_Y62_N0      ; soc|u_dmem|mem_rtl_0|auto_generated|ram_block1a5|portbaddr[8]                                                       ;
+;   22.345 ;   0.372 ; FF ; CELL ; 0      ; M10K_X49_Y62_N0      ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a5~portb_address_reg8       ;
++----------+---------+----+------+--------+----------------------+---------------------------------------------------------------------------------------------------------------------+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                                                         ;
++----------+---------+----+------+--------+------------------+---------------------------------------------------------------------------------------------------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location         ; Element                                                                                                       ;
++----------+---------+----+------+--------+------------------+---------------------------------------------------------------------------------------------------------------+
+; 20.000   ; 20.000  ;    ;      ;        ;                  ; latch edge time                                                                                               ;
+; 29.865   ; 9.865   ;    ;      ;        ;                  ; clock path                                                                                                    ;
+;   20.000 ;   0.000 ;    ;      ;        ;                  ; source latency                                                                                                ;
+;   20.000 ;   0.000 ;    ;      ; 1      ; PIN_AF14         ; CLOCK_50                                                                                                      ;
+;   20.000 ;   0.000 ; RR ; IC   ; 1      ; IOIBUF_X32_Y0_N1 ; CLOCK_50~input|i                                                                                              ;
+;   20.661 ;   0.661 ; RR ; CELL ; 1      ; IOIBUF_X32_Y0_N1 ; CLOCK_50~input|o                                                                                              ;
+;   22.461 ;   1.800 ; RR ; IC   ; 1      ; FF_X31_Y8_N43    ; clk|clk                                                                                                       ;
+;   22.846 ;   0.385 ; RR ; CELL ; 1      ; FF_X31_Y8_N43    ; clk                                                                                                           ;
+;   22.846 ;   0.000 ;    ; uTco ; 1      ; FF_X31_Y8_N43    ; clk                                                                                                           ;
+;   22.846 ;   0.000 ; FF ; CELL ; 1      ; FF_X31_Y8_N43    ; clk|q                                                                                                         ;
+;   25.180 ;   2.334 ; FF ; IC   ; 1      ; CLKCTRL_G2       ; clk~CLKENA0|inclk                                                                                             ;
+;   25.456 ;   0.276 ; FF ; CELL ; 1274   ; CLKCTRL_G2       ; clk~CLKENA0|outclk                                                                                            ;
+;   27.091 ;   1.635 ; FF ; IC   ; 14     ; M10K_X49_Y62_N0  ; soc|u_dmem|mem_rtl_0|auto_generated|ram_block1a5|clk1                                                         ;
+;   27.460 ;   0.369 ; FR ; CELL ; 0      ; M10K_X49_Y62_N0  ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a5~portb_address_reg8 ;
+;   29.865 ;   2.405 ;    ;      ;        ;                  ; clock pessimism removed                                                                                       ;
+; 29.545   ; -0.320  ;    ;      ;        ;                  ; clock uncertainty                                                                                             ;
+; 29.545   ; 0.000   ;    ; uTsu ; 0      ; M10K_X49_Y62_N0  ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a5~portb_address_reg8 ;
++----------+---------+----+------+--------+------------------+---------------------------------------------------------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+Path #3: Setup slack is 7.203 
+===============================================================================
++------------------------------------------------------------------------------------------------------------------------------------------+
+; Path Summary                                                                                                                             ;
++--------------------+---------------------------------------------------------------------------------------------------------------------+
+; Property           ; Value                                                                                                               ;
++--------------------+---------------------------------------------------------------------------------------------------------------------+
+; From Node          ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ;
+; To Node            ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a8~portb_address_reg6       ;
+; Launch Clock       ; clk                                                                                                                 ;
+; Latch Clock        ; clk (INVERTED)                                                                                                      ;
+; Data Arrival Time  ; 22.343                                                                                                              ;
+; Data Required Time ; 29.546                                                                                                              ;
+; Slack              ; 7.203                                                                                                               ;
++--------------------+---------------------------------------------------------------------------------------------------------------------+
+
++------------------------------------------------------------------------------------+
+; Statistics                                                                         ;
++------------------------+--------+-------+-------------+------------+-------+-------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min   ; Max   ;
++------------------------+--------+-------+-------------+------------+-------+-------+
+; Setup Relationship     ; 20.000 ;       ;             ;            ;       ;       ;
+; Clock Skew             ; -1.269 ;       ;             ;            ;       ;       ;
+; Data Delay             ; 11.208 ;       ;             ;            ;       ;       ;
+; Number of Logic Levels ;        ; 5     ;             ;            ;       ;       ;
+; Physical Delays        ;        ;       ;             ;            ;       ;       ;
+;  Arrival Path          ;        ;       ;             ;            ;       ;       ;
+;   Clock                ;        ;       ;             ;            ;       ;       ;
+;    IC                  ;        ; 4     ; 8.262       ; 74         ; 0.000 ; 4.008 ;
+;    Cell                ;        ; 5     ; 2.873       ; 26         ; 0.000 ; 1.373 ;
+;    uTco                ;        ; 1     ; 0.000       ; 0          ; 0.000 ; 0.000 ;
+;   Data                 ;        ;       ;             ;            ;       ;       ;
+;    IC                  ;        ; 9     ; 7.427       ; 66         ; 0.000 ; 1.935 ;
+;    Cell                ;        ; 10    ; 3.781       ; 34         ; 0.000 ; 0.906 ;
+;    uTco                ;        ; 1     ; 0.000       ; 0          ; 0.000 ; 0.000 ;
+;  Required Path         ;        ;       ;             ;            ;       ;       ;
+;   Clock                ;        ;       ;             ;            ;       ;       ;
+;    IC                  ;        ; 4     ; 5.769       ; 77         ; 0.000 ; 2.334 ;
+;    Cell                ;        ; 5     ; 1.692       ; 23         ; 0.000 ; 0.661 ;
+;    uTco                ;        ; 1     ; 0.000       ; 0          ; 0.000 ; 0.000 ;
++------------------------+--------+-------+-------------+------------+-------+-------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                                                    ;
++----------+---------+----+------+--------+----------------------+---------------------------------------------------------------------------------------------------------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location             ; Element                                                                                                             ;
++----------+---------+----+------+--------+----------------------+---------------------------------------------------------------------------------------------------------------------+
+; 0.000    ; 0.000   ;    ;      ;        ;                      ; launch edge time                                                                                                    ;
+; 11.135   ; 11.135  ;    ;      ;        ;                      ; clock path                                                                                                          ;
+;   0.000  ;   0.000 ;    ;      ;        ;                      ; source latency                                                                                                      ;
+;   0.000  ;   0.000 ;    ;      ; 1      ; PIN_AF14             ; CLOCK_50                                                                                                            ;
+;   0.000  ;   0.000 ; RR ; IC   ; 1      ; IOIBUF_X32_Y0_N1     ; CLOCK_50~input|i                                                                                                    ;
+;   0.661  ;   0.661 ; RR ; CELL ; 1      ; IOIBUF_X32_Y0_N1     ; CLOCK_50~input|o                                                                                                    ;
+;   2.758  ;   2.097 ; RR ; IC   ; 1      ; FF_X31_Y8_N43        ; clk|clk                                                                                                             ;
+;   3.314  ;   0.556 ; RR ; CELL ; 1      ; FF_X31_Y8_N43        ; clk                                                                                                                 ;
+;   3.314  ;   0.000 ;    ; uTco ; 1      ; FF_X31_Y8_N43        ; clk                                                                                                                 ;
+;   3.314  ;   0.000 ; RR ; CELL ; 1      ; FF_X31_Y8_N43        ; clk|q                                                                                                               ;
+;   7.322  ;   4.008 ; RR ; IC   ; 1      ; CLKCTRL_G2           ; clk~CLKENA0|inclk                                                                                                   ;
+;   7.605  ;   0.283 ; RR ; CELL ; 1274   ; CLKCTRL_G2           ; clk~CLKENA0|outclk                                                                                                  ;
+;   9.762  ;   2.157 ; RR ; IC   ; 14     ; M10K_X26_Y58_N0      ; soc|u_imem|mem_rtl_0|auto_generated|ram_block1a20|clk0                                                              ;
+;   11.135 ;   1.373 ; RR ; CELL ; 2      ; M10K_X26_Y58_N0      ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ;
+; 22.343   ; 11.208  ;    ;      ;        ;                      ; data path                                                                                                           ;
+;   11.135 ;   0.000 ;    ; uTco ; 2      ; M10K_X26_Y58_N0      ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ;
+;   12.041 ;   0.906 ; RF ; CELL ; 132    ; M10K_X26_Y58_N0      ; soc|u_imem|mem_rtl_0|auto_generated|ram_block1a20|portadataout[0]                                                   ;
+;   13.725 ;   1.684 ; FF ; IC   ; 1      ; LABCELL_X31_Y63_N6   ; soc|core|u_regfile|registers~2672|dataa                                                                             ;
+;   14.205 ;   0.480 ; FF ; CELL ; 1      ; LABCELL_X31_Y63_N6   ; soc|core|u_regfile|registers~2672|combout                                                                           ;
+;   15.280 ;   1.075 ; FF ; IC   ; 1      ; MLABCELL_X28_Y61_N0  ; soc|core|u_regfile|registers~1759|datab                                                                             ;
+;   15.771 ;   0.491 ; FF ; CELL ; 1      ; MLABCELL_X28_Y61_N0  ; soc|core|u_regfile|registers~1759|combout                                                                           ;
+;   16.448 ;   0.677 ; FF ; IC   ; 1      ; MLABCELL_X25_Y61_N36 ; soc|core|u_regfile|registers~1771|datab                                                                             ;
+;   16.918 ;   0.470 ; FF ; CELL ; 5      ; MLABCELL_X25_Y61_N36 ; soc|core|u_regfile|registers~1771|combout                                                                           ;
+;   18.853 ;   1.935 ; FF ; IC   ; 1      ; LABCELL_X40_Y62_N27  ; soc|core|alu_b[5]~17|dataf                                                                                          ;
+;   18.927 ;   0.074 ; FF ; CELL ; 3      ; LABCELL_X40_Y62_N27  ; soc|core|alu_b[5]~17|combout                                                                                        ;
+;   19.127 ;   0.200 ; FF ; IC   ; 3      ; LABCELL_X40_Y62_N45  ; soc|core|u_alu|adder_result[5]|datad                                                                                ;
+;   19.360 ;   0.233 ; FR ; CELL ; 1      ; LABCELL_X40_Y62_N45  ; soc|core|u_alu|adder_result[5]|shareout                                                                             ;
+;   19.360 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X40_Y62_N48  ; soc|core|u_alu|adder_result[6]|sharein                                                                              ;
+;   19.789 ;   0.429 ; RR ; CELL ; 1      ; LABCELL_X40_Y62_N48  ; soc|core|u_alu|adder_result[6]|cout                                                                                 ;
+;   19.789 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X40_Y62_N51  ; soc|core|u_alu|adder_result[7]|cin                                                                                  ;
+;   19.789 ;   0.000 ; RR ; CELL ; 1      ; LABCELL_X40_Y62_N51  ; soc|core|u_alu|adder_result[7]|cout                                                                                 ;
+;   19.789 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X40_Y62_N54  ; soc|core|u_alu|adder_result[8]|cin                                                                                  ;
+;   20.095 ;   0.306 ; RF ; CELL ; 54     ; LABCELL_X40_Y62_N54  ; soc|core|u_alu|adder_result[8]|sumout                                                                               ;
+;   21.951 ;   1.856 ; FF ; IC   ; 1      ; M10K_X49_Y59_N0      ; soc|u_dmem|mem_rtl_0|auto_generated|ram_block1a8|portbaddr[6]                                                       ;
+;   22.343 ;   0.392 ; FF ; CELL ; 0      ; M10K_X49_Y59_N0      ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a8~portb_address_reg6       ;
++----------+---------+----+------+--------+----------------------+---------------------------------------------------------------------------------------------------------------------+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                                                         ;
++----------+---------+----+------+--------+------------------+---------------------------------------------------------------------------------------------------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location         ; Element                                                                                                       ;
++----------+---------+----+------+--------+------------------+---------------------------------------------------------------------------------------------------------------+
+; 20.000   ; 20.000  ;    ;      ;        ;                  ; latch edge time                                                                                               ;
+; 29.866   ; 9.866   ;    ;      ;        ;                  ; clock path                                                                                                    ;
+;   20.000 ;   0.000 ;    ;      ;        ;                  ; source latency                                                                                                ;
+;   20.000 ;   0.000 ;    ;      ; 1      ; PIN_AF14         ; CLOCK_50                                                                                                      ;
+;   20.000 ;   0.000 ; RR ; IC   ; 1      ; IOIBUF_X32_Y0_N1 ; CLOCK_50~input|i                                                                                              ;
+;   20.661 ;   0.661 ; RR ; CELL ; 1      ; IOIBUF_X32_Y0_N1 ; CLOCK_50~input|o                                                                                              ;
+;   22.461 ;   1.800 ; RR ; IC   ; 1      ; FF_X31_Y8_N43    ; clk|clk                                                                                                       ;
+;   22.846 ;   0.385 ; RR ; CELL ; 1      ; FF_X31_Y8_N43    ; clk                                                                                                           ;
+;   22.846 ;   0.000 ;    ; uTco ; 1      ; FF_X31_Y8_N43    ; clk                                                                                                           ;
+;   22.846 ;   0.000 ; FF ; CELL ; 1      ; FF_X31_Y8_N43    ; clk|q                                                                                                         ;
+;   25.180 ;   2.334 ; FF ; IC   ; 1      ; CLKCTRL_G2       ; clk~CLKENA0|inclk                                                                                             ;
+;   25.456 ;   0.276 ; FF ; CELL ; 1274   ; CLKCTRL_G2       ; clk~CLKENA0|outclk                                                                                            ;
+;   27.091 ;   1.635 ; FF ; IC   ; 14     ; M10K_X49_Y59_N0  ; soc|u_dmem|mem_rtl_0|auto_generated|ram_block1a8|clk1                                                         ;
+;   27.461 ;   0.370 ; FR ; CELL ; 0      ; M10K_X49_Y59_N0  ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a8~portb_address_reg6 ;
+;   29.866 ;   2.405 ;    ;      ;        ;                  ; clock pessimism removed                                                                                       ;
+; 29.546   ; -0.320  ;    ;      ;        ;                  ; clock uncertainty                                                                                             ;
+; 29.546   ; 0.000   ;    ; uTsu ; 0      ; M10K_X49_Y59_N0  ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a8~portb_address_reg6 ;
++----------+---------+----+------+--------+------------------+---------------------------------------------------------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+==== First half: rising to falling edge ====
+----------------
+; Command Info ;
+----------------
+Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 7.166 
+
+Tcl Command:
+    report_timing -append -setup -file reports/de1_soc-timing.txt -rise_from_clock [get_clocks {clk}] -fall_to_clock [get_clocks {clk}] -npaths 1 -detail path_only
+
+Options:
+    -rise_from_clock [get_clocks {clk}] 
+    -fall_to_clock [get_clocks {clk}] 
+    -setup 
+    -npaths 1 
+    -detail path_only 
+    -file {reports/de1_soc-timing.txt} 
+    -append 
+
+Delay Model:
+    Slow 1100mV 85C Model
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Summary of Paths                                                                                                                                                                                                                                                                                                  ;
++-------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                                                                                                           ; To Node                                                                                                       ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 7.166 ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a8~portb_address_reg6 ; clk          ; clk         ; 20.000       ; -1.269     ; 11.245     ;
++-------+---------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+Path #1: Setup slack is 7.166 
+===============================================================================
++------------------------------------------------------------------------------------------------------------------------------------------+
+; Path Summary                                                                                                                             ;
++--------------------+---------------------------------------------------------------------------------------------------------------------+
+; Property           ; Value                                                                                                               ;
++--------------------+---------------------------------------------------------------------------------------------------------------------+
+; From Node          ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ;
+; To Node            ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a8~portb_address_reg6       ;
+; Launch Clock       ; clk                                                                                                                 ;
+; Latch Clock        ; clk (INVERTED)                                                                                                      ;
+; Data Arrival Time  ; 22.380                                                                                                              ;
+; Data Required Time ; 29.546                                                                                                              ;
+; Slack              ; 7.166                                                                                                               ;
++--------------------+---------------------------------------------------------------------------------------------------------------------+
+
++-----------------------------------------------------------------------------------------+
+; Statistics                                                                              ;
++---------------------------+--------+-------+-------------+------------+--------+--------+
+; Property                  ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++---------------------------+--------+-------+-------------+------------+--------+--------+
+; Setup Relationship        ; 20.000 ;       ;             ;            ;        ;        ;
+; Clock Skew                ; -1.269 ;       ;             ;            ;        ;        ;
+; Data Delay                ; 11.245 ;       ;             ;            ;        ;        ;
+; Number of Logic Levels    ;        ; 5     ;             ;            ;        ;        ;
+; Physical Delays           ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path             ;        ;       ;             ;            ;        ;        ;
+;   Clock                   ;        ;       ;             ;            ;        ;        ;
+;    Clock Network (Lumped) ;        ; 1     ; 11.135      ; 100        ; 11.135 ; 11.135 ;
+;   Data                    ;        ;       ;             ;            ;        ;        ;
+;    IC                     ;        ; 8     ; 7.089       ; 63         ; 0.000  ; 1.939  ;
+;    Cell                   ;        ; 9     ; 4.156       ; 37         ; 0.000  ; 0.906  ;
+;    uTco                   ;        ; 1     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;  Required Path            ;        ;       ;             ;            ;        ;        ;
+;   Clock                   ;        ;       ;             ;            ;        ;        ;
+;    Clock Network (Lumped) ;        ; 1     ; 7.461       ; 100        ; 7.461  ; 7.461  ;
++---------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                                                     ;
++----------+----------+----+------+--------+----------------------+---------------------------------------------------------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location             ; Element                                                                                                             ;
++----------+----------+----+------+--------+----------------------+---------------------------------------------------------------------------------------------------------------------+
+; 0.000    ; 0.000    ;    ;      ;        ;                      ; launch edge time                                                                                                    ;
+; 11.135   ; 11.135   ;    ;      ;        ;                      ; clock path                                                                                                          ;
+;   11.135 ;   11.135 ; R  ;      ;        ;                      ; clock network delay                                                                                                 ;
+; 22.380   ; 11.245   ;    ;      ;        ;                      ; data path                                                                                                           ;
+;   11.135 ;   0.000  ;    ; uTco ; 2      ; M10K_X26_Y58_N0      ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a20~PORT_A_WRITE_ENABLE_REG ;
+;   12.041 ;   0.906  ; RF ; CELL ; 132    ; M10K_X26_Y58_N0      ; soc|u_imem|mem_rtl_0|auto_generated|ram_block1a20|portadataout[0]                                                   ;
+;   13.980 ;   1.939  ; FF ; IC   ; 1      ; LABCELL_X31_Y63_N0   ; soc|core|u_regfile|registers~2633|datad                                                                             ;
+;   14.416 ;   0.436  ; FF ; CELL ; 1      ; LABCELL_X31_Y63_N0   ; soc|core|u_regfile|registers~2633|combout                                                                           ;
+;   15.172 ;   0.756  ; FF ; IC   ; 1      ; MLABCELL_X28_Y61_N24 ; soc|core|u_regfile|registers~1708|dataa                                                                             ;
+;   15.667 ;   0.495  ; FF ; CELL ; 1      ; MLABCELL_X28_Y61_N24 ; soc|core|u_regfile|registers~1708|combout                                                                           ;
+;   16.420 ;   0.753  ; FF ; IC   ; 1      ; LABCELL_X27_Y63_N39  ; soc|core|u_regfile|registers~1720|dataa                                                                             ;
+;   16.899 ;   0.479  ; FF ; CELL ; 5      ; LABCELL_X27_Y63_N39  ; soc|core|u_regfile|registers~1720|combout                                                                           ;
+;   18.489 ;   1.590  ; FF ; IC   ; 1      ; LABCELL_X40_Y62_N21  ; soc|core|alu_b[6]~14|datab                                                                                          ;
+;   18.968 ;   0.479  ; FF ; CELL ; 3      ; LABCELL_X40_Y62_N21  ; soc|core|alu_b[6]~14|combout                                                                                        ;
+;   19.163 ;   0.195  ; FF ; IC   ; 3      ; LABCELL_X40_Y62_N48  ; soc|core|u_alu|adder_result[6]|datad                                                                                ;
+;   19.826 ;   0.663  ; FR ; CELL ; 1      ; LABCELL_X40_Y62_N48  ; soc|core|u_alu|adder_result[6]|cout                                                                                 ;
+;   19.826 ;   0.000  ; RR ; IC   ; 2      ; LABCELL_X40_Y62_N51  ; soc|core|u_alu|adder_result[7]|cin                                                                                  ;
+;   19.826 ;   0.000  ; RR ; CELL ; 1      ; LABCELL_X40_Y62_N51  ; soc|core|u_alu|adder_result[7]|cout                                                                                 ;
+;   19.826 ;   0.000  ; RR ; IC   ; 2      ; LABCELL_X40_Y62_N54  ; soc|core|u_alu|adder_result[8]|cin                                                                                  ;
+;   20.132 ;   0.306  ; RF ; CELL ; 54     ; LABCELL_X40_Y62_N54  ; soc|core|u_alu|adder_result[8]|sumout                                                                               ;
+;   21.988 ;   1.856  ; FF ; IC   ; 1      ; M10K_X49_Y59_N0      ; soc|u_dmem|mem_rtl_0|auto_generated|ram_block1a8|portbaddr[6]                                                       ;
+;   22.380 ;   0.392  ; FF ; CELL ; 0      ; M10K_X49_Y59_N0      ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a8~portb_address_reg6       ;
++----------+----------+----+------+--------+----------------------+---------------------------------------------------------------------------------------------------------------------+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                                                        ;
++----------+---------+----+------+--------+-----------------+---------------------------------------------------------------------------------------------------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location        ; Element                                                                                                       ;
++----------+---------+----+------+--------+-----------------+---------------------------------------------------------------------------------------------------------------+
+; 20.000   ; 20.000  ;    ;      ;        ;                 ; latch edge time                                                                                               ;
+; 29.866   ; 9.866   ;    ;      ;        ;                 ; clock path                                                                                                    ;
+;   27.461 ;   7.461 ; F  ;      ;        ;                 ; clock network delay                                                                                           ;
+;   29.866 ;   2.405 ;    ;      ;        ;                 ; clock pessimism removed                                                                                       ;
+; 29.546   ; -0.320  ;    ;      ;        ;                 ; clock uncertainty                                                                                             ;
+; 29.546   ; 0.000   ;    ; uTsu ; 0      ; M10K_X49_Y59_N0 ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a8~portb_address_reg6 ;
++----------+---------+----+------+--------+-----------------+---------------------------------------------------------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+==== Second half: falling to rising edge ====
+----------------
+; Command Info ;
+----------------
+Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 8.127 
+
+Tcl Command:
+    report_timing -append -setup -file reports/de1_soc-timing.txt -fall_from_clock [get_clocks {clk}] -rise_to_clock [get_clocks {clk}] -npaths 1 -detail path_only
+
+Options:
+    -fall_from_clock [get_clocks {clk}] 
+    -rise_to_clock [get_clocks {clk}] 
+    -setup 
+    -npaths 1 
+    -detail path_only 
+    -file {reports/de1_soc-timing.txt} 
+    -append 
+
+Delay Model:
+    Slow 1100mV 85C Model
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Summary of Paths                                                                                                                                                                                                                                                          ;
++-------+--------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                                                                                                          ; To Node                                                                ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+--------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 8.127 ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a0~PORT_B_WRITE_ENABLE_REG ; riscv_soc:soc|riscv_core:core|regfile:u_regfile|registers~282DUPLICATE ; clk          ; clk         ; 20.000       ; -1.482     ; 10.071     ;
++-------+--------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+Path #1: Setup slack is 8.127 
+===============================================================================
++-----------------------------------------------------------------------------------------------------------------------------------------+
+; Path Summary                                                                                                                            ;
++--------------------+--------------------------------------------------------------------------------------------------------------------+
+; Property           ; Value                                                                                                              ;
++--------------------+--------------------------------------------------------------------------------------------------------------------+
+; From Node          ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a0~PORT_B_WRITE_ENABLE_REG ;
+; To Node            ; riscv_soc:soc|riscv_core:core|regfile:u_regfile|registers~282DUPLICATE                                             ;
+; Launch Clock       ; clk (INVERTED)                                                                                                     ;
+; Latch Clock        ; clk                                                                                                                ;
+; Data Arrival Time  ; 41.310                                                                                                             ;
+; Data Required Time ; 49.437                                                                                                             ;
+; Slack              ; 8.127                                                                                                              ;
++--------------------+--------------------------------------------------------------------------------------------------------------------+
+
++-----------------------------------------------------------------------------------------+
+; Statistics                                                                              ;
++---------------------------+--------+-------+-------------+------------+--------+--------+
+; Property                  ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++---------------------------+--------+-------+-------------+------------+--------+--------+
+; Setup Relationship        ; 20.000 ;       ;             ;            ;        ;        ;
+; Clock Skew                ; -1.482 ;       ;             ;            ;        ;        ;
+; Data Delay                ; 10.071 ;       ;             ;            ;        ;        ;
+; Number of Logic Levels    ;        ; 5     ;             ;            ;        ;        ;
+; Physical Delays           ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path             ;        ;       ;             ;            ;        ;        ;
+;   Clock                   ;        ;       ;             ;            ;        ;        ;
+;    Clock Network (Lumped) ;        ; 1     ; 11.239      ; 100        ; 11.239 ; 11.239 ;
+;   Data                    ;        ;       ;             ;            ;        ;        ;
+;    IC                     ;        ; 6     ; 7.598       ; 75         ; 0.168  ; 1.908  ;
+;    Cell                   ;        ; 7     ; 2.473       ; 25         ; 0.073  ; 0.884  ;
+;    uTco                   ;        ; 1     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;  Required Path            ;        ;       ;             ;            ;        ;        ;
+;   Clock                   ;        ;       ;             ;            ;        ;        ;
+;    Clock Network (Lumped) ;        ; 1     ; 7.352       ; 100        ; 7.352  ; 7.352  ;
++---------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                                                   ;
++----------+----------+----+------+--------+---------------------+--------------------------------------------------------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location            ; Element                                                                                                            ;
++----------+----------+----+------+--------+---------------------+--------------------------------------------------------------------------------------------------------------------+
+; 20.000   ; 20.000   ;    ;      ;        ;                     ; launch edge time                                                                                                   ;
+; 31.239   ; 11.239   ;    ;      ;        ;                     ; clock path                                                                                                         ;
+;   31.239 ;   11.239 ; F  ;      ;        ;                     ; clock network delay                                                                                                ;
+; 41.310   ; 10.071   ;    ;      ;        ;                     ; data path                                                                                                          ;
+;   31.239 ;   0.000  ;    ; uTco ; 2      ; M10K_X41_Y66_N0     ; riscv_soc:soc|dmem:u_dmem|altsyncram:mem_rtl_0|altsyncram_2bq1:auto_generated|ram_block1a0~PORT_B_WRITE_ENABLE_REG ;
+;   32.123 ;   0.884  ; RF ; CELL ; 1      ; M10K_X41_Y66_N0     ; soc|u_dmem|mem_rtl_0|auto_generated|ram_block1a0|portbdataout[1]                                                   ;
+;   33.676 ;   1.553  ; FF ; IC   ; 1      ; LABCELL_X45_Y63_N51 ; soc|dmem_read_data[7]~12|datac                                                                                     ;
+;   34.090 ;   0.414  ; FF ; CELL ; 2      ; LABCELL_X45_Y63_N51 ; soc|dmem_read_data[7]~12|combout                                                                                   ;
+;   34.258 ;   0.168  ; FF ; IC   ; 1      ; LABCELL_X45_Y63_N54 ; soc|core|u_load_store|ShiftRight0~2|dataf                                                                          ;
+;   34.331 ;   0.073  ; FF ; CELL ; 4      ; LABCELL_X45_Y63_N54 ; soc|core|u_load_store|ShiftRight0~2|combout                                                                        ;
+;   35.188 ;   0.857  ; FF ; IC   ; 1      ; LABCELL_X46_Y61_N42 ; soc|core|u_load_store|Mux0~0|dataf                                                                                 ;
+;   35.264 ;   0.076  ; FF ; CELL ; 16     ; LABCELL_X46_Y61_N42 ; soc|core|u_load_store|Mux0~0|combout                                                                               ;
+;   36.568 ;   1.304  ; FF ; IC   ; 1      ; LABCELL_X42_Y62_N0  ; soc|core|Mux6~0|datac                                                                                              ;
+;   37.008 ;   0.440  ; FF ; CELL ; 1      ; LABCELL_X42_Y62_N0  ; soc|core|Mux6~0|combout                                                                                            ;
+;   38.816 ;   1.808  ; FF ; IC   ; 1      ; LABCELL_X30_Y59_N6  ; soc|core|Mux6~1|dataf                                                                                              ;
+;   38.892 ;   0.076  ; FF ; CELL ; 32     ; LABCELL_X30_Y59_N6  ; soc|core|Mux6~1|combout                                                                                            ;
+;   40.800 ;   1.908  ; FF ; IC   ; 1      ; FF_X23_Y65_N32      ; soc|core|u_regfile|registers~282DUPLICATE|asdata                                                                   ;
+;   41.310 ;   0.510  ; FF ; CELL ; 1      ; FF_X23_Y65_N32      ; riscv_soc:soc|riscv_core:core|regfile:u_regfile|registers~282DUPLICATE                                             ;
++----------+----------+----+------+--------+---------------------+--------------------------------------------------------------------------------------------------------------------+
+
++-----------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                ;
++----------+---------+----+------+--------+----------------+------------------------------------------------------------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location       ; Element                                                                ;
++----------+---------+----+------+--------+----------------+------------------------------------------------------------------------+
+; 40.000   ; 40.000  ;    ;      ;        ;                ; latch edge time                                                        ;
+; 49.757   ; 9.757   ;    ;      ;        ;                ; clock path                                                             ;
+;   47.352 ;   7.352 ; R  ;      ;        ;                ; clock network delay                                                    ;
+;   49.757 ;   2.405 ;    ;      ;        ;                ; clock pessimism removed                                                ;
+; 49.437   ; -0.320  ;    ;      ;        ;                ; clock uncertainty                                                      ;
+; 49.437   ; 0.000   ;    ; uTsu ; 1      ; FF_X23_Y65_N32 ; riscv_soc:soc|riscv_core:core|regfile:u_regfile|registers~282DUPLICATE ;
++----------+---------+----+------+--------+----------------+------------------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+==== Whole cycle: rising to rising edge ====
+----------------
+; Command Info ;
+----------------
+Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 15.339 
+
+Tcl Command:
+    report_timing -append -setup -file reports/de1_soc-timing.txt -rise_from_clock [get_clocks {clk}] -rise_to_clock [get_clocks {clk}] -npaths 1 -detail path_only
+
+Options:
+    -rise_from_clock [get_clocks {clk}] 
+    -rise_to_clock [get_clocks {clk}] 
+    -setup 
+    -npaths 1 
+    -detail path_only 
+    -file {reports/de1_soc-timing.txt} 
+    -append 
+
+Delay Model:
+    Slow 1100mV 85C Model
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Summary of Paths                                                                                                                                                                                                                                                                                                  ;
++--------+--------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                                                                                                          ; To Node                                                                                                       ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+--------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 15.339 ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a2~PORT_A_WRITE_ENABLE_REG ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a0~porta_address_reg2 ; clk          ; clk         ; 40.000       ; -1.310     ; 23.031     ;
++--------+--------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+Path #1: Setup slack is 15.339 
+===============================================================================
++-----------------------------------------------------------------------------------------------------------------------------------------+
+; Path Summary                                                                                                                            ;
++--------------------+--------------------------------------------------------------------------------------------------------------------+
+; Property           ; Value                                                                                                              ;
++--------------------+--------------------------------------------------------------------------------------------------------------------+
+; From Node          ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a2~PORT_A_WRITE_ENABLE_REG ;
+; To Node            ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a0~porta_address_reg2      ;
+; Launch Clock       ; clk                                                                                                                ;
+; Latch Clock        ; clk                                                                                                                ;
+; Data Arrival Time  ; 34.223                                                                                                             ;
+; Data Required Time ; 49.562                                                                                                             ;
+; Slack              ; 15.339                                                                                                             ;
++--------------------+--------------------------------------------------------------------------------------------------------------------+
+
++-----------------------------------------------------------------------------------------+
+; Statistics                                                                              ;
++---------------------------+--------+-------+-------------+------------+--------+--------+
+; Property                  ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++---------------------------+--------+-------+-------------+------------+--------+--------+
+; Setup Relationship        ; 40.000 ;       ;             ;            ;        ;        ;
+; Clock Skew                ; -1.310 ;       ;             ;            ;        ;        ;
+; Data Delay                ; 23.031 ;       ;             ;            ;        ;        ;
+; Number of Logic Levels    ;        ; 14    ;             ;            ;        ;        ;
+; Physical Delays           ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path             ;        ;       ;             ;            ;        ;        ;
+;   Clock                   ;        ;       ;             ;            ;        ;        ;
+;    Clock Network (Lumped) ;        ; 1     ; 11.192      ; 100        ; 11.192 ; 11.192 ;
+;   Data                    ;        ;       ;             ;            ;        ;        ;
+;    IC                     ;        ; 15    ; 16.548      ; 72         ; 0.205  ; 2.592  ;
+;    Cell                   ;        ; 16    ; 6.483       ; 28         ; 0.074  ; 0.910  ;
+;    uTco                   ;        ; 1     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;  Required Path            ;        ;       ;             ;            ;        ;        ;
+;   Clock                   ;        ;       ;             ;            ;        ;        ;
+;    Clock Network (Lumped) ;        ; 1     ; 7.477       ; 100        ; 7.477  ; 7.477  ;
++---------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                                                    ;
++----------+----------+----+------+--------+----------------------+--------------------------------------------------------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location             ; Element                                                                                                            ;
++----------+----------+----+------+--------+----------------------+--------------------------------------------------------------------------------------------------------------------+
+; 0.000    ; 0.000    ;    ;      ;        ;                      ; launch edge time                                                                                                   ;
+; 11.192   ; 11.192   ;    ;      ;        ;                      ; clock path                                                                                                         ;
+;   11.192 ;   11.192 ; R  ;      ;        ;                      ; clock network delay                                                                                                ;
+; 34.223   ; 23.031   ;    ;      ;        ;                      ; data path                                                                                                          ;
+;   11.192 ;   0.000  ;    ; uTco ; 2      ; M10K_X41_Y56_N0      ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a2~PORT_A_WRITE_ENABLE_REG ;
+;   12.102 ;   0.910  ; RF ; CELL ; 10     ; M10K_X41_Y56_N0      ; soc|u_imem|mem_rtl_0|auto_generated|ram_block1a2|portadataout[1]                                                   ;
+;   13.460 ;   1.358  ; FF ; IC   ; 1      ; LABCELL_X36_Y62_N42  ; soc|core|u_control|WideOr4~1|datab                                                                                 ;
+;   13.928 ;   0.468  ; FR ; CELL ; 8      ; LABCELL_X36_Y62_N42  ; soc|core|u_control|WideOr4~1|combout                                                                               ;
+;   14.370 ;   0.442  ; RR ; IC   ; 1      ; LABCELL_X36_Y62_N48  ; soc|core|u_imm_gen|Mux20~0|dataa                                                                                   ;
+;   14.873 ;   0.503  ; RF ; CELL ; 3      ; LABCELL_X36_Y62_N48  ; soc|core|u_imm_gen|Mux20~0|combout                                                                                 ;
+;   16.222 ;   1.349  ; FF ; IC   ; 1      ; MLABCELL_X39_Y59_N33 ; soc|core|alu_b[4]~3|datad                                                                                          ;
+;   16.541 ;   0.319  ; FF ; CELL ; 9      ; MLABCELL_X39_Y59_N33 ; soc|core|alu_b[4]~3|combout                                                                                        ;
+;   17.917 ;   1.376  ; FF ; IC   ; 1      ; LABCELL_X30_Y58_N36  ; soc|core|u_alu|Mux7~2|dataa                                                                                        ;
+;   18.397 ;   0.480  ; FF ; CELL ; 21     ; LABCELL_X30_Y58_N36  ; soc|core|u_alu|Mux7~2|combout                                                                                      ;
+;   20.374 ;   1.977  ; FF ; IC   ; 1      ; LABCELL_X43_Y59_N45  ; soc|core|u_alu|Mux8~0|datac                                                                                        ;
+;   20.814 ;   0.440  ; FF ; CELL ; 4      ; LABCELL_X43_Y59_N45  ; soc|core|u_alu|Mux8~0|combout                                                                                      ;
+;   22.024 ;   1.210  ; FF ; IC   ; 1      ; LABCELL_X45_Y58_N21  ; soc|core|u_alu|Mux7~6|datac                                                                                        ;
+;   22.432 ;   0.408  ; FF ; CELL ; 1      ; LABCELL_X45_Y58_N21  ; soc|core|u_alu|Mux7~6|combout                                                                                      ;
+;   23.478 ;   1.046  ; FF ; IC   ; 1      ; LABCELL_X43_Y59_N0   ; soc|core|u_alu|Mux7~10|datab                                                                                       ;
+;   23.932 ;   0.454  ; FF ; CELL ; 1      ; LABCELL_X43_Y59_N0   ; soc|core|u_alu|Mux7~10|combout                                                                                     ;
+;   24.157 ;   0.225  ; FF ; IC   ; 1      ; LABCELL_X43_Y59_N30  ; soc|core|u_alu|Mux7~11|datag                                                                                       ;
+;   24.481 ;   0.324  ; FF ; CELL ; 3      ; LABCELL_X43_Y59_N30  ; soc|core|u_alu|Mux7~11|combout                                                                                     ;
+;   25.388 ;   0.907  ; FF ; IC   ; 1      ; LABCELL_X42_Y60_N21  ; soc|core|u_alu|Equal3~14|datad                                                                                     ;
+;   25.742 ;   0.354  ; FR ; CELL ; 1      ; LABCELL_X42_Y60_N21  ; soc|core|u_alu|Equal3~14|combout                                                                                   ;
+;   25.947 ;   0.205  ; RR ; IC   ; 1      ; LABCELL_X42_Y60_N12  ; soc|core|u_alu|Equal3~13|datac                                                                                     ;
+;   26.315 ;   0.368  ; RR ; CELL ; 2      ; LABCELL_X42_Y60_N12  ; soc|core|u_alu|Equal3~13|combout                                                                                   ;
+;   26.837 ;   0.522  ; RR ; IC   ; 1      ; MLABCELL_X39_Y60_N0  ; soc|core|Mux0~0|dataf                                                                                              ;
+;   26.924 ;   0.087  ; RF ; CELL ; 2      ; MLABCELL_X39_Y60_N0  ; soc|core|Mux0~0|combout                                                                                            ;
+;   27.861 ;   0.937  ; FF ; IC   ; 1      ; MLABCELL_X34_Y61_N6  ; soc|core|next_pc[1]~2|datad                                                                                        ;
+;   28.165 ;   0.304  ; FR ; CELL ; 15     ; MLABCELL_X34_Y61_N6  ; soc|core|next_pc[1]~2|combout                                                                                      ;
+;   29.033 ;   0.868  ; RR ; IC   ; 1      ; LABCELL_X35_Y60_N36  ; soc|core|pc_after_edge[2]~1|datac                                                                                  ;
+;   29.456 ;   0.423  ; RF ; CELL ; 11     ; LABCELL_X35_Y60_N36  ; soc|core|pc_after_edge[2]~1|combout                                                                                ;
+;   30.990 ;   1.534  ; FF ; IC   ; 1      ; LABCELL_X33_Y61_N3   ; soc|core|pc_after_edge[4]~7|dataf                                                                                  ;
+;   31.064 ;   0.074  ; FF ; CELL ; 17     ; LABCELL_X33_Y61_N3   ; soc|core|pc_after_edge[4]~7|combout                                                                                ;
+;   33.656 ;   2.592  ; FF ; IC   ; 1      ; M10K_X49_Y63_N0      ; soc|u_imem|mem_rtl_0|auto_generated|ram_block1a0|portaaddr[2]                                                      ;
+;   34.223 ;   0.567  ; FF ; CELL ; 0      ; M10K_X49_Y63_N0      ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a0~porta_address_reg2      ;
++----------+----------+----+------+--------+----------------------+--------------------------------------------------------------------------------------------------------------------+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                                                        ;
++----------+---------+----+------+--------+-----------------+---------------------------------------------------------------------------------------------------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location        ; Element                                                                                                       ;
++----------+---------+----+------+--------+-----------------+---------------------------------------------------------------------------------------------------------------+
+; 40.000   ; 40.000  ;    ;      ;        ;                 ; latch edge time                                                                                               ;
+; 49.882   ; 9.882   ;    ;      ;        ;                 ; clock path                                                                                                    ;
+;   47.477 ;   7.477 ; R  ;      ;        ;                 ; clock network delay                                                                                           ;
+;   49.882 ;   2.405 ;    ;      ;        ;                 ; clock pessimism removed                                                                                       ;
+; 49.562   ; -0.320  ;    ;      ;        ;                 ; clock uncertainty                                                                                             ;
+; 49.562   ; 0.000   ;    ; uTsu ; 0      ; M10K_X49_Y63_N0 ; riscv_soc:soc|imem:u_imem|altsyncram:mem_rtl_0|altsyncram_huc1:auto_generated|ram_block1a0~porta_address_reg2 ;
++----------+---------+----+------+--------+-----------------+---------------------------------------------------------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+

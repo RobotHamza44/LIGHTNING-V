@@ -1,0 +1,36 @@
+# speed.qsf - how fast can the processor run, and how big is it?
+# Only the computer itself, with no board connections.
+
+set_global_assignment -name TOP_LEVEL_ENTITY riscv_soc
+set_parameter -name PROGRAM_FILE "../programs/snake/snake.hex"
+set_global_assignment -name FAMILY "Cyclone V"
+set_global_assignment -name DEVICE 5CSEMA5F31C6
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name NUM_PARALLEL_PROCESSORS ALL
+set_global_assignment -name SEARCH_PATH ../programs/snake
+
+set_global_assignment -name VERILOG_FILE ../rtl/alu.v
+set_global_assignment -name VERILOG_FILE ../rtl/control.v
+set_global_assignment -name VERILOG_FILE ../rtl/imm_gen.v
+set_global_assignment -name VERILOG_FILE ../rtl/load_store.v
+set_global_assignment -name VERILOG_FILE ../rtl/regfile.v
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/memory.sv
+set_global_assignment -name VERILOG_FILE ../rtl/riscv_core.v
+set_global_assignment -name VERILOG_FILE ../rtl/accelerator.v
+set_global_assignment -name VERILOG_FILE ../rtl/riscv_soc.v
+set_global_assignment -name SDC_FILE speed.sdc
+
+# Ask for speed rather than small size or short compile time
+set_global_assignment -name OPTIMIZATION_MODE "HIGH PERFORMANCE EFFORT"
+
+# The ports are not real pins here, so they must not affect the timing
+set_instance_assignment -name VIRTUAL_PIN ON -to keys[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to pointer_x[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to pointer_y[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to pointer_down
+set_instance_assignment -name VIRTUAL_PIN ON -to reset
+set_instance_assignment -name VIRTUAL_PIN ON -to pixel_write
+set_instance_assignment -name VIRTUAL_PIN ON -to pixel_index[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to pixel_color[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to halted
+set_instance_assignment -name VIRTUAL_PIN ON -to fault

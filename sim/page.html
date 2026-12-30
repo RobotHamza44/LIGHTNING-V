@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+         align-items: center; justify-content: center; gap: 14px;
+         background: #14181b; color: #e8ecea; font: 16px/1.5 system-ui, sans-serif; }
+  h1 { font-size: 20px; margin: 0; padding: 0 16px; font-weight: 600; text-align: center; }
+  canvas { width: min(94vw, 800px, calc((100vh - 210px) * 4 / 3)); min-width: 280px;
+           image-rendering: pixelated; border-radius: 6px; touch-action: none; }
+  p { margin: 0; text-align: center; padding: 0 16px; color: #aab4b0; }
+  #stats { font-variant-numeric: tabular-nums; font-size: 14px; }
+  #pad { display: none; grid-template-columns: repeat(3, 64px); gap: 6px; }
+  @media (pointer: coarse) { .snake #pad { display: grid; } }
+  button { height: 52px; font-size: 20px; color: inherit; background: #2a3237;
+           border: 0; border-radius: 8px; touch-action: none; user-select: none; }
+</style>
+</head>
+<body class="{{PROGRAM}}">
+<h1>{{TITLE}}</h1>
+<canvas id="screen" width="160" height="120" tabindex="0" aria-label="Screen"></canvas>
+<p>{{HELP}}</p>
+<div id="pad">
+  <span></span><button data-key="1" aria-label="Up">▲</button><span></span>
+  <button data-key="4" aria-label="Left">◀</button>
+  <button data-key="16" aria-label="Start or pause">●</button>
+  <button data-key="8" aria-label="Right">▶</button>
+  <span></span><button data-key="2" aria-label="Down">▼</button><span></span>
+</div>
+<p id="stats">Loading...</p>
+<script>
+// The processor's Verilog was turned into WebAssembly by Verilator and
+// Emscripten. This page only passes it key presses and shows its screen.
+const FRAME_CYCLES = 50000;            // CYCLES_PER_FRAME in riscv_soc.v
+const KEYS = { ArrowUp: 1, KeyW: 1, ArrowDown: 2, KeyS: 2, ArrowLeft: 4, KeyA: 4,
+               ArrowRight: 8, KeyD: 8, Space: 16 };
+let held = 0, tapped = 0;              // tapped: a quick press still lasts one frame
+
+addEventListener("keydown", e => {
+  const key = KEYS[e.code];
+  if (!key) return;
+  e.preventDefault();
+  if (!e.repeat) { held |= key; tapped |= key; }
+});
+addEventListener("keyup", e => { held &= ~(KEYS[e.code] || 0); });
+addEventListener("blur", () => { held = 0; });
+for (const button of document.querySelectorAll("button")) {
+  const key = +button.dataset.key;
+  button.addEventListener("pointerdown", e => { e.preventDefault(); held |= key; tapped |= key; });
+  for (const type of ["pointerup", "pointercancel", "pointerleave"])
+    button.addEventListener(type, () => { held &= ~key; });
+}
+
+// Mouse or finger, as a position on the 160 x 120 screen
+const canvas = document.getElementById("screen");
+let pointer = { x: 0, y: 0, down: false };
+function movePointer(e) {
+  const box = canvas.getBoundingClientRect();
+  const place = (value, size) => Math.max(0, Math.min(size - 1, Math.floor(value * size)));
+  pointer.x = place((e.clientX - box.left) / box.width, 160);
+  pointer.y = place((e.clientY - box.top) / box.height, 120);
+}
+canvas.addEventListener("pointerdown", e => {
+  canvas.setPointerCapture(e.pointerId);
+  movePointer(e);
+  pointer.down = true;
+});
+canvas.addEventListener("pointermove", movePointer);
+for (const type of ["pointerup", "pointercancel"])
+  canvas.addEventListener(type, () => { pointer.down = false; });
+
+var Module = {
+  onRuntimeInitialized() {
+    const context = canvas.getContext("2d");
+    const image = context.createImageData(160, 120);
+    const stats = document.getElementById("stats");
+    // 8-bit colour (3 red, 3 green, 2 blue) to normal colour
+    const colors = new Uint32Array(256);
+    for (let c = 0; c < 256; c++)
+      colors[c] = 255 << 24 | Math.round((c & 3) * 85) << 16
+                | Math.round((c >> 2 & 7) * 255 / 7) << 8 | Math.round((c >> 5) * 255 / 7);
+    const output = new Uint32Array(image.data.buffer);
+
+    Module._start();
+    let last = performance.now(), owed = 0, statTime = last, statCycles = 0;
+
+    function draw(now) {
+      // Run 60 game frames per second, whatever the monitor's speed
+      owed = Math.min(owed + (now - last) * 60 / 1000, 3);
+      last = now;
+      while (owed >= 1) {
+        Module._point(pointer.x, pointer.y, pointer.down);
+        Module._run(held | tapped, FRAME_CYCLES);
+        tapped = 0;
+        owed--;
+      }
+      const start = Module._screen();
+      const pixels = Module.HEAPU8.subarray(start, start + 160 * 120);
+      for (let i = 0; i < pixels.length; i++) output[i] = colors[pixels[i]];
+      context.putImageData(image, 0, 0);
+
+      if (now - statTime > 500) {
+        const cycles = Module._cycles();
+        const speed = (cycles - statCycles) / (now - statTime) / 1000;
+        stats.textContent = Module._halted() ? "The processor has stopped."
+          : `Simulated clock ${speed.toFixed(1)} MHz, ${(cycles / 1e6).toFixed(0)} million cycles, `
+            + `${Module._pixels().toLocaleString("en")} pixels drawn`;
+        statTime = now;
+        statCycles = cycles;
+      }
+      requestAnimationFrame(draw);
+    }
+    requestAnimationFrame(draw);
+  },
+};
+</script>
+<script>/*SIMULATOR*/</script>
+</body>
+</html>

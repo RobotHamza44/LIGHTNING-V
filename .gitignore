@@ -1,0 +1,13 @@
+# Quartus build files
+quartus/db/
+quartus/incremental_db/
+quartus/output_files/*
+!quartus/output_files/de1_soc.sof
+
+# Board files of earlier versions
+quartus/reports/*/board-file/
+
+# Practice pages
+handwritten/
+
+__pycache__/

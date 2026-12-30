@@ -1,0 +1,6 @@
+# Open this file in Quartus. It has two versions ("revisions") of the design:
+#   speed     the computer alone, to measure clock speed and size
+#   de1_soc   ready for a DE1-SoC board with a VGA monitor
+# Switch between them in the Project menu, under Revisions.
+PROJECT_REVISION = "speed"
+PROJECT_REVISION = "de1_soc"

@@ -1,0 +1,21 @@
+Test results, 2026-12-25, Icarus Verilog 12.0 and Verilator 5.020
+Command: python3 tests/run_tests.py --random 1000 --riscv-tests PATH --snake
+(The Snake part is from a second run, after a test for the snake hitting itself was added.)
+
+alu_tb: passed
+blocks_tb: passed
+5 + 7 = 12 program: passed
+C test program: passed
+Official RISC-V tests: 41 of 41 passed
+Random programs: 1000 of 1000 matched the model, 522555 instructions
+  38 of 38 instruction types used (least used: fence, 3852 times)
+  endings: {'halted=1 fault=1': 659, 'halted=1 fault=0': 341}
+Snake:
+  Wall: game over at the edge after 12 more steps
+  Pause: works
+  Self: game over when the snake hits itself
+  Full game: 12009 steps, ended with the board full
+  Replay: works
+  540752000 clock cycles simulated, 5332046 pixels drawn
+  SNAKE TEST PASSED
+ALL TESTS PASSED

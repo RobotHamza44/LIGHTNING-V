@@ -1,0 +1,6 @@
+# Keep line endings as they are, and count only the source code in the
+# language statistics
+* -text
+*.html linguist-generated
+sim/page.html -linguist-generated
+quartus/reports/** linguist-documentation

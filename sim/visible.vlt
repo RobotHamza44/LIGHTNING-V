@@ -1,0 +1,11 @@
+`verilator_config
+// Lets the simulator load a program into the two memories.
+public_flat_rw -module "imem" -var "mem"
+public_flat_rw -module "dmem" -var "mem"
+// Lets the digit test see where the time goes
+public_flat_rd -module "riscv_core" -var "pc"
+public_flat_rd -module "accelerator" -var "state"
+
+// Lets the board test see the pixels the processor draws
+public_flat_rd -module "de1_soc" -var "clk"
+public_flat_rd -module "de1_soc" -var "pixel_*"

@@ -1,0 +1,61 @@
+Test results, 2026-12-26, Icarus Verilog 12.0 and Verilator 5.020
+Both runs used the final Verilog, with the memory address taken straight from the adder.
+
+=== Run 1: python3 tests/run_tests.py --random 1000 --riscv-tests PATH
+
+alu_tb: passed
+blocks_tb: passed
+5 + 7 = 12 program: passed
+C test program: passed
+Official RISC-V tests: 41 of 41 passed
+Random programs: 1000 of 1000 matched the model, 522555 instructions
+  38 of 38 instruction types used (least used: fence, 3852 times)
+  endings: {'halted=1 fault=1': 659, 'halted=1 fault=0': 341}
+ALL TESTS PASSED
+
+=== Run 2: python3 tests/run_tests.py --random 20 --programs
+
+alu_tb: passed
+blocks_tb: passed
+5 + 7 = 12 program: passed
+C test program: passed
+Official RISC-V tests: not run (give --riscv-tests FOLDER)
+Random programs: 20 of 20 matched the model, 10208 instructions
+  38 of 38 instruction types used (least used: fence, 78 times)
+  endings: {'halted=1 fault=1': 14, 'halted=1 fault=0': 6}
+Building the simulators for Snake, the drawing page and the board...
+snake_test:
+  Wall: game over at the edge after 12 more steps
+  Pause: works
+  Self: game over when the snake hits itself
+  Full game: 12009 steps, ended with the board full
+  Replay: works
+  540752000 clock cycles simulated, 5332046 pixels drawn
+  SNAKE TEST PASSED
+drawing_test:
+  large, in the middle: 0 1 2 3 4 5 6 7 8 9
+  small, top left: 0 1 2 3 4 5 6 7 8 4(wrong)
+  medium, bottom right: 0 1 2 3 4 5 6 7 8 9
+  29 of 30 drawings recognized
+  DRAWING TEST PASSED
+board_test:
+  vga-title: the monitor picture matches
+  vga-game: the monitor picture matches
+  The keys steer the snake
+  BOARD TEST PASSED
+ALL TESTS PASSED
+
+=== ALU test: vvp alu_test
+
+Hand-worked cases done: 16 checks, 0 errors
+Tricky values done:     1456 checks, 0 errors
+Random values done:     101456 checks, 0 errors
+ALL TESTS PASSED
+
+=== Block test: vvp blocks_test
+
+Registers:           15000 checks, 0 errors
+Immediate generator: 20000 checks, 0 errors
+Control logic:       20105 checks, 0 errors
+Load/store unit:     20145 checks, 0 errors
+ALL TESTS PASSED

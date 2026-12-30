@@ -1,0 +1,10 @@
+Digit recognition on the simulated processor, 2026-12-26, Verilator 5.020
+Command: python3 tests/test_digits.py MNIST_FOLDER --fast 10000 --simple 1000
+
+Simple version: 1000 digits, 97.70% correct, 0 scores differ from the Python version
+  clock cycles per digit: 154,948 on average, 119,103 to 205,026
+  70% of the time is spent multiplying and adding (__mulsi3)
+Fast version: 10000 digits, 97.05% correct, 0 scores differ from the Python version
+  clock cycles per digit: 50,837 on average, 16,709 to 115,239
+  96% of the time is spent multiplying and adding (add_row)
+DIGIT TEST PASSED

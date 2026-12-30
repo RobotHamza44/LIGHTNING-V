@@ -1,0 +1,77 @@
+Test results with the AI accelerator, 2026-12-26
+Icarus Verilog 12.0 and Verilator 5.020. All runs used the final Verilog.
+
+=== Digit recognition: python3 tests/test_digits.py MNIST_FOLDER --simple 1000
+
+Simple version: 1000 digits, 97.70% correct, 0 scores differ from the Python version
+  clock cycles per digit: 154,953 on average, 119,108 to 205,031
+  70% of the time is spent multiplying and adding (__mulsi3)
+Fast version: 10000 digits, 97.05% correct, 0 scores differ from the Python version
+  clock cycles per digit: 50,837 on average, 16,709 to 115,239
+  96% of the time is spent multiplying and adding (add_row)
+AI accelerator: 10000 digits, 97.05% correct, 0 scores differ from the Python version
+  clock cycles per digit: 428 on average, 425 to 435
+  the accelerator is busy for 242 of those cycles
+  loading its weights, once at the start: 4,085 cycles
+The accelerator is 119 times faster than the fast version
+DIGIT TEST PASSED
+
+=== Accelerator on its own: vvp accelerator_test
+
+Hand-worked neuron done: 34 checks, 0 errors
+Largest totals done:     69 checks, 0 errors
+Random layers done:      82873 checks, 0 errors
+ALL TESTS PASSED
+
+=== All tests, part 1: python3 tests/run_tests.py --random 1000 --riscv-tests PATH
+
+alu_tb: passed
+blocks_tb: passed
+accelerator_tb: passed
+5 + 7 = 12 program: passed
+C test program: passed
+Official RISC-V tests: 41 of 41 passed
+Random programs: 1000 of 1000 matched the model, 522555 instructions
+  38 of 38 instruction types used (least used: fence, 3852 times)
+  endings: {'halted=1 fault=1': 659, 'halted=1 fault=0': 341}
+ALL TESTS PASSED
+
+=== All tests, part 2: python3 tests/run_tests.py --random 20 --programs
+
+alu_tb: passed
+blocks_tb: passed
+accelerator_tb: passed
+5 + 7 = 12 program: passed
+C test program: passed
+Official RISC-V tests: not run (give --riscv-tests FOLDER)
+Random programs: 20 of 20 matched the model, 10208 instructions
+  38 of 38 instruction types used (least used: fence, 78 times)
+  endings: {'halted=1 fault=1': 14, 'halted=1 fault=0': 6}
+Building the simulators for Snake, the drawing page and the board...
+snake_test:
+  Wall: game over at the edge after 12 more steps
+  Pause: works
+  Self: game over when the snake hits itself
+  Full game: 12009 steps, ended with the board full
+  Replay: works
+  540752000 clock cycles simulated, 5332046 pixels drawn
+  SNAKE TEST PASSED
+drawing_test:
+  large, in the middle: 0 1 2 3 4 5 6 7 8 9
+  small, top left: 0 1 2 3 4 5 6 7 8 4(wrong)
+  medium, bottom right: 0 1 2 3 4 5 6 7 8 9
+  29 of 30 drawings recognized, with at most 411 clock cycles on the accelerator
+  DRAWING TEST PASSED
+board_test:
+  vga-title: the monitor picture matches
+  vga-game: the monitor picture matches
+  The keys steer the snake
+  BOARD TEST PASSED
+ALL TESTS PASSED
+
+=== The digit page, on the 30 test drawings (average clock cycles)
+
+Finding, resizing and centering the drawing:   70,738
+Recognizing it, processor alone:               57,618
+Recognizing it, with the accelerator:             411 at most
+From lifting the pen to the answer:           128,356 before, 71,149 now (1.8 times faster)
